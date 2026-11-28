@@ -1,0 +1,47 @@
+{
+  "categories": [
+    {
+      "id": "skill-cat-1",
+      "icon": "Code2",
+      "title": "Programming",
+      "skills": [
+        "Python",
+        "SQL",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "visible": true
+    },
+    {
+      "id": "skill-cat-2",
+      "icon": "Database",
+      "title": "Data Science",
+      "skills": [
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Scikit-learn (Basic)",
+        "Power BI",
+        "Excel"
+      ],
+      "visible": true
+    },
+    {
+      "id": "skill-cat-3",
+      "icon": "Wrench",
+      "title": "Tools",
+      "skills": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Jupyter Notebook",
+        "MS Office",
+        "Claude",
+        "ChatGPT",
+        "Antigravity"
+      ],
+      "visible": true
+    }
+  ]
+}

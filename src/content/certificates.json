@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "cert-1",
+      "name": "OOPs Using JAVA",
+      "issuer": "Simplilearn",
+      "date": "2025",
+      "url": "https://drive.google.com/file/d/1SGZrYT2O9hjyl_JE5ZA1ALj6Nz-8o006/view?usp=drive_link",
+      "image": "/uploads/oops-using-java.png",
+      "visible": true
+    },
+    {
+      "id": "cert-2",
+      "name": "Introduction to Kali Linux Basics",
+      "issuer": "Simplilearn",
+      "date": "2025",
+      "url": "https://drive.google.com/file/d/1VpqgsPn3d9TVAb6BlinuzyjUzsSvQpVD/view?usp=drive_link",
+      "image": "/uploads/introduction-to-kali-linux-basics.png",
+      "visible": true
+    },
+    {
+      "id": "cert-3",
+      "name": "1st Rank Class (Sem 4)",
+      "issuer": "Atmiya University",
+      "date": "2025",
+      "url": "https://drive.google.com/file/d/1-Ecpf7jw450wdcjnK8VBe4vm9yHiMx4n/view?usp=drive_link",
+      "image": "/uploads/sem-4-class-1st-rank-certificate.jpg",
+      "visible": true
+    },
+    {
+      "id": "cert-4",
+      "name": "CTOP Presentation 1st Rank",
+      "issuer": "Atmiya University",
+      "date": "2025",
+      "url": "https://drive.google.com/file/d/1PVhkndcOKkGGYp60hUDyz3SXK0lzOyxP/view?usp=drive_link",
+      "image": "/uploads/c-to-p-1st-rank-certificate.jpg",
+      "visible": true
+    }
+  ]
+}

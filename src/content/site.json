@@ -1,0 +1,17 @@
+{
+  "navbar": {
+    "brand": "Rishi Charadva B",
+    "brandAccent": "."
+  },
+  "footer": {
+    "title": "Rishi Charadva Portfolio",
+    "copyright": "© 2026 Rishi Charadva"
+  },
+  "seo": {
+    "title": "Rishi Charadva — Aspiring Data Scientist",
+    "description": "Portfolio of Rishi Charadva — BCA Data Science student building data-driven solutions with Python, SQL, and Machine Learning.",
+    "author": "Rishi Charadva",
+    "ogTitle": "Rishi Charadva — Aspiring Data Scientist",
+    "ogDescription": "BCA Data Science student building practical projects in Python, SQL, and Machine Learning."
+  }
+}

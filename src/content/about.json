@@ -1,0 +1,45 @@
+{
+  "paragraphs": [
+    "I'm a Bachelor of Computer Applications (Data Science) student who genuinely enjoys working with data. I spend my days learning Python, exploring datasets, and building small projects that help me understand how theory turns into real results.",
+    "My focus is on the fundamentals — writing clean Python, getting comfortable with SQL, and using tools like Pandas, NumPy, and Scikit-learn to answer everyday questions with data. I'm not trying to sound like a senior engineer; I'm a student building a foundation.",
+    "Right now I'm looking for internships and entry-level opportunities where I can contribute, learn from experienced mentors, and keep growing as a data practitioner."
+  ],
+  "highlights": [
+    {
+      "id": "hl-1",
+      "icon": "BarChart3",
+      "label": "Data Analytics",
+      "visible": true
+    },
+    {
+      "id": "hl-2",
+      "icon": "BrainCircuit",
+      "label": "Machine Learning",
+      "visible": true
+    },
+    {
+      "id": "hl-3",
+      "icon": "Code2",
+      "label": "Python Development",
+      "visible": true
+    },
+    {
+      "id": "hl-4",
+      "icon": "Lightbulb",
+      "label": "Real-world Problem Solving",
+      "visible": true
+    },
+    {
+      "id": "ac9f7363-8c6d-464c-9b7d-0ab7b2de59ce",
+      "icon": "Star",
+      "label": "Prompt Engineering",
+      "visible": true
+    },
+    {
+      "id": "baed2b95-3e6f-43ee-b4f8-f839d15558e6",
+      "icon": "Star",
+      "label": "AI-assisted Development",
+      "visible": true
+    }
+  ]
+}

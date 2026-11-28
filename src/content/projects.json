@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "id": "proj-3",
+      "image": "/uploads/vaultrag.jpg",
+      "name": "VaultRAG: Secure Multi-Modal RAG with Filter-Inside-Retrieval Access Control",
+      "description": "VaultRAG is an on-premise, multi-modal RAG platform that enforces document-, row-, and column-level access control directly inside Qdrant vector retrieval using server-side permission tokens (role:*, dept:*, emp:*, usr:*). It indexes PDFs, OCR-scanned images with bounding-box citations, CSVs with sensitive column masking, and database rows—delivering locally generated, fact-verified answers (Ollama) with prompt-injection guards, granular document sharing, and privacy-preserving admin audit logs.",
+      "tech": [
+        "Python (FastAPI)",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "BAAI/bge-m3",
+        "Qdrant/bm25 (fastembed)",
+        "BAAI/bge-reranker-v2-m3 (sentence-transformers)",
+        "SQLAlchemy",
+        "PostgreSQL 16",
+        "Docker Compose"
+      ],
+      "github": "https://github.com/rishicharadva16/VaultRAG.git",
+      "demo": "https://drive.google.com/file/d/1QG5c3tQFkRk1OkRT-WEXOY0JaxkZuTyH/view?usp=drive_link",
+      "visible": true
+    },
+    {
+      "id": "proj-1",
+      "image": "/uploads/voxbill-thumbnail.png",
+      "name": "VoxBill — AI Voice Billing & Restaurant POS System",
+      "description": "VoxBill is an AI-powered restaurant POS and billing platform built for seamless front-of-house and management workflows. On the waiter side, staff can speak table orders in English, Hindi, or Gujarati—or scan handwritten slips with Vision AI—to add items directly to live table tickets. On the manager side, admins get real-time SSE order alerts, hands-free voice control, GST/UPI invoicing, and live sales analytics.",
+      "tech": [
+        "Python",
+        "Flask",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Anthropic Claude Vision API",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Web Speech API"
+      ],
+      "github": "https://github.com/rishicharadva16/VoxBill--AI.git",
+      "demo": "https://drive.google.com/file/d/1QG5c3tQFkRk1OkRT-WEXOY0JaxkZuTyH/view?usp=drive_link",
+      "visible": true
+    },
+    {
+      "id": "proj-2",
+      "image": "/uploads/healthai.jpg",
+      "name": "HealthAI — AI-Powered Multilingual Healthcare Screening Assistant",
+      "description": "HealthAI is a full-stack, multilingual AI healthcare screening web application built with Flask, MongoDB Atlas, scikit-learn, Groq, and Google Gemini Vision. Designed to support both Patient and Doctor accounts, it streamlines first-pass symptom screening, disease education, medical image analysis, PDF reporting, and nearby specialist discovery across English, Hindi (हिंदी), and Gujarati (ગુજરાતી).",
+      "tech": [
+        "Python",
+        "Flask",
+        "MongoDB Atlas",
+        "scikit-learn",
+        "Groq API",
+        "Google Gemini Vision API",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "github": "https://github.com/rishicharadva16/HealthAI.git",
+      "demo": "https://drive.google.com/file/d/1nthqgqV4HpVxy2zlRjej5yf6t7Db82jE/view?usp=drive_link",
+      "visible": true
+    }
+  ]
+}

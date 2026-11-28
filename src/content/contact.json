@@ -1,0 +1,39 @@
+{
+  "heading": "Contact information",
+  "description": "Feel free to reach out through any of the channels below.",
+  "formEndpoint": "",
+  "items": [
+    {
+      "id": "contact-1",
+      "icon": "Mail",
+      "label": "Email",
+      "value": "rishisoni1607@gmail.com",
+      "href": "mailto:rishisoni1607@gmail.com",
+      "visible": true
+    },
+    {
+      "id": "contact-2",
+      "icon": "Github",
+      "label": "GitHub",
+      "value": "github.com/rishicharadva16",
+      "href": "https://github.com/rishicharadva16",
+      "visible": true
+    },
+    {
+      "id": "contact-3",
+      "icon": "Linkedin",
+      "label": "LinkedIn",
+      "value": "linkedin.com/in/rishicharadva",
+      "href": "https://www.linkedin.com/in/rishi-charadva1607/",
+      "visible": true
+    },
+    {
+      "id": "contact-4",
+      "icon": "MapPin",
+      "label": "Location",
+      "value": "Rajkot, Gujarat, India.",
+      "href": "",
+      "visible": true
+    }
+  ]
+}

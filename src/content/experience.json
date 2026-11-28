@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "exp-1",
+      "title": "Data Science Intern",
+      "period": "Jan 2026 – April 2026",
+      "company": "Imbuesoft LLP",
+      "icon": "Briefcase",
+      "responsibilities": [
+        "Built practical data science projects to strengthen Python skills.",
+        "Worked with datasets for cleaning, analysis, and visualization.",
+        "Learned machine learning fundamentals through hands-on implementation.",
+        "Continuously improved problem-solving through real-world projects."
+      ],
+      "skills": [
+        "Python",
+        "Pandas",
+        "SQL",
+        "Power BI",
+        "Communication",
+        "Teamwork"
+      ],
+      "visible": true
+    },
+    {
+      "id": "exp-2",
+      "title": "Medical Assistant - Rajkot",
+      "period": "Dec 2024 – July 2026",
+      "company": "Forrum Enterprise - Rajkot",
+      "icon": "Briefcase",
+      "responsibilities": [
+        "Managed daily office operations and administrative tasks.",
+        "Maintained inventory and organized medical stock records.",
+        "Assisted with billing, invoicing, and documentation.",
+        "Coordinated with customers and suppliers regarding orders and deliveries.",
+        "Ensured accurate record keeping and efficient workflow."
+      ],
+      "skills": [
+        "Communication",
+        "Time Management",
+        "Attention to Detail",
+        "Customer Service",
+        "Teamwork",
+        "Inventory Management",
+        "Record Keeping",
+        "Billing"
+      ],
+      "visible": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "greeting": "Hi, I'm",
+  "name": "Rishi Charadva",
+  "role": "Aspiring Data Scientist",
+  "intro": "Building data-driven solutions using Python, SQL, Machine Learning, and Data Analytics.",
+  "resumeUrl": "/rishi-charadva-resume.pdf",
+  "resumeLabel": "Download Resume",
+  "ctaLabel": "View Projects",
+  "ctaTarget": "projects",
+  "profileImage": "/uploads/profile.png",
+  "linkedinUrl": "https://www.linkedin.com/in/rishi-charadva1607/",
+  "githubUrl": "https://github.com/rishicharadva16"
+}

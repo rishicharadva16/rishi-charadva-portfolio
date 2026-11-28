@@ -1,0 +1,88 @@
+{
+  "order": [
+    {
+      "id": "home",
+      "navLabel": "Home",
+      "component": "Hero",
+      "visible": true,
+      "heading": null
+    },
+    {
+      "id": "about",
+      "navLabel": "About",
+      "component": "About",
+      "visible": true,
+      "heading": {
+        "eyebrow": "About Me",
+        "title": "A student learning by building",
+        "description": ""
+      }
+    },
+    {
+      "id": "skills",
+      "navLabel": "Skills",
+      "component": "Skills",
+      "visible": true,
+      "heading": {
+        "eyebrow": "Skills",
+        "title": "Tools I'm learning and working with",
+        "description": ""
+      }
+    },
+    {
+      "id": "projects",
+      "navLabel": "Projects",
+      "component": "Projects",
+      "visible": true,
+      "heading": {
+        "eyebrow": "Projects",
+        "title": "Things I've built while learning",
+        "description": "A small collection of practical projects that reflect where I am in my Data Science journey."
+      }
+    },
+    {
+      "id": "education",
+      "navLabel": "Education",
+      "component": "Education",
+      "visible": true,
+      "heading": {
+        "eyebrow": "Education",
+        "title": "Academic background",
+        "description": ""
+      }
+    },
+    {
+      "id": "experience",
+      "navLabel": "Experience",
+      "component": "Experience",
+      "visible": true,
+      "heading": {
+        "eyebrow": "Experience",
+        "title": "Where I've worked and learned",
+        "description": ""
+      }
+    },
+    {
+      "id": "certificates",
+      "navLabel": "Certificates",
+      "component": "Certificates",
+      "visible": true,
+      "heading": {
+        "eyebrow": "Certificates",
+        "title": "Courses and credentials",
+        "description": ""
+      }
+    },
+    {
+      "id": "contact",
+      "navLabel": "Contact",
+      "component": "Contact",
+      "visible": true,
+      "heading": {
+        "eyebrow": "Contact",
+        "title": "Let's connect",
+        "description": "Have an internship opportunity, a question, or just want to say hi? Drop a message."
+      }
+    }
+  ]
+}

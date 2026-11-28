@@ -11,6 +11,13 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import siteData from "@/content/site.json";
+import themeData from "@/content/theme.json";
+import type { SiteContent, ThemeContent } from "@/content/schema";
+import { applyThemeCssVars } from "@/lib/theme";
+
+const site = siteData as SiteContent;
+const theme = themeData as ThemeContent;
 
 function NotFoundComponent() {
   return (
@@ -77,19 +84,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Rishi Charadva — Aspiring Data Scientist" },
-      {
-        name: "description",
-        content:
-          "Portfolio of Rishi Charadva — BCA Data Science student building data-driven solutions with Python, SQL, and Machine Learning.",
-      },
-      { name: "author", content: "Rishi Charadva" },
-      { property: "og:title", content: "Rishi Charadva — Aspiring Data Scientist" },
-      {
-        property: "og:description",
-        content:
-          "BCA Data Science student building practical projects in Python, SQL, and Machine Learning.",
-      },
+      { title: site.seo.title },
+      { name: "description", content: site.seo.description },
+      { name: "author", content: site.seo.author },
+      { property: "og:title", content: site.seo.ogTitle },
+      { property: "og:description", content: site.seo.ogDescription },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -202,6 +201,10 @@ function useAvatarFavicon() {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   useAvatarFavicon();
+
+  useEffect(() => {
+    applyThemeCssVars(theme);
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>

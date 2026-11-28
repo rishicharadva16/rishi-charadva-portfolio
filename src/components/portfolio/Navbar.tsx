@@ -1,22 +1,34 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import siteData from "@/content/site.json";
+import sectionsData from "@/content/sections.json";
+import type { SiteContent, SectionsContent } from "@/content/schema";
 
-const links = [
-  { id: "home", label: "Home" },
-  { id: "about", label: "About" },
-  { id: "skills", label: "Skills" },
-  { id: "projects", label: "Projects" },
-  { id: "education", label: "Education" },
-  { id: "experience", label: "Experience" },
-  { id: "certificates", label: "Certificates" },
-  { id: "contact", label: "Contact" },
-];
+const defaultSite = siteData as SiteContent;
+const defaultSections = sectionsData as SectionsContent;
 
-export function Navbar() {
+export function Navbar({
+  site = defaultSite,
+  sections = defaultSections,
+}: {
+  site?: SiteContent;
+  sections?: SectionsContent;
+}) {
   const [active, setActive] = useState("home");
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+
+  const links = useMemo(
+    () =>
+      sections.order
+        .filter((s) => s.visible)
+        .map((s) => ({
+          id: s.id,
+          label: s.navLabel || s.id.charAt(0).toUpperCase() + s.id.slice(1),
+        })),
+    [sections],
+  );
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -42,7 +54,7 @@ export function Navbar() {
       observers.push(io);
     });
     return () => observers.forEach((o) => o.disconnect());
-  }, []);
+  }, [links]);
 
   const handleClick = (id: string) => {
     setOpen(false);
@@ -54,9 +66,7 @@ export function Navbar() {
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all",
-        scrolled
-          ? "border-b border-border bg-background/85 backdrop-blur-md"
-          : "bg-transparent",
+        scrolled ? "border-b border-border bg-background/85 backdrop-blur-md" : "bg-transparent",
       )}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
@@ -64,7 +74,8 @@ export function Navbar() {
           onClick={() => handleClick("home")}
           className="text-lg font-bold tracking-tight text-primary"
         >
-          Rishi Charadva B<span className="text-accent">.</span>
+          {site.navbar.brand}
+          <span className="text-accent">{site.navbar.brandAccent}</span>
         </button>
 
         <ul className="hidden items-center gap-1 lg:flex">
@@ -74,9 +85,7 @@ export function Navbar() {
                 onClick={() => handleClick(l.id)}
                 className={cn(
                   "rounded-md px-3 py-2 text-sm font-medium transition-colors",
-                  active === l.id
-                    ? "text-accent"
-                    : "text-muted-foreground hover:text-foreground",
+                  active === l.id ? "text-accent" : "text-muted-foreground hover:text-foreground",
                 )}
               >
                 {l.label}
