@@ -241,7 +241,9 @@ function AdminShell() {
                 {pendingCount} unsaved {pendingCount === 1 ? "change" : "changes"}
               </span>
             ) : (
-              <span className="hidden text-xs text-muted-foreground sm:inline">All changes published</span>
+              <span className="hidden text-xs text-muted-foreground sm:inline">
+                All changes published
+              </span>
             )}
           </div>
 

@@ -202,10 +202,7 @@ function validateDeletePath(path: string): string {
   return path;
 }
 
-async function createGitHubBlob(
-  content: string,
-  encoding: "utf-8" | "base64",
-): Promise<string> {
+async function createGitHubBlob(content: string, encoding: "utf-8" | "base64"): Promise<string> {
   const base = await githubApiBase();
   const res = await fetch(`${base}/git/blobs`, {
     method: "POST",
@@ -416,10 +413,9 @@ export async function listMediaFiles(): Promise<MediaFileEntry[]> {
     }
   }
 
-  const resumeRes = await fetch(
-    `${base}/contents/public/rishi-charadva-resume.pdf?ref=${branch}`,
-    { headers },
-  );
+  const resumeRes = await fetch(`${base}/contents/public/rishi-charadva-resume.pdf?ref=${branch}`, {
+    headers,
+  });
   if (resumeRes.ok) {
     const resumeItem = (await resumeRes.json()) as GitHubContentsItem;
     results.push({

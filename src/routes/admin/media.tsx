@@ -235,11 +235,7 @@ function MediaPage() {
                   className="overflow-hidden rounded-2xl border border-border bg-background shadow-sm"
                 >
                   <div className="aspect-[16/10] bg-secondary">
-                    <img
-                      src={item.url}
-                      alt={item.name}
-                      className="h-full w-full object-cover"
-                    />
+                    <img src={item.url} alt={item.name} className="h-full w-full object-cover" />
                   </div>
                   <div className="space-y-2 p-4">
                     <div className="flex items-center justify-between gap-2">

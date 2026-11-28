@@ -84,9 +84,7 @@ function SiteEditor() {
         <h2 className="mb-4 text-lg font-semibold text-foreground">Footer</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
-            <label className="mb-1.5 block text-sm font-medium text-foreground">
-              Footer Title
-            </label>
+            <label className="mb-1.5 block text-sm font-medium text-foreground">Footer Title</label>
             <Input
               value={site.footer.title}
               onChange={(e) => updateFooter("title", e.target.value)}

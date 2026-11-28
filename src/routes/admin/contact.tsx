@@ -84,9 +84,7 @@ function ContactEditor() {
   return (
     <div className="space-y-8">
       <div>
-        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-          Contact
-        </p>
+        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">Contact</p>
         <h1 className="text-3xl font-bold tracking-tight text-foreground">Contact Section</h1>
         <p className="mt-1 text-sm text-muted-foreground">
           Edit contact details, links, and an optional form submission endpoint.
@@ -97,9 +95,7 @@ function ContactEditor() {
         <h2 className="mb-4 text-lg font-semibold text-foreground">Info Card & Form Endpoint</h2>
         <div className="grid gap-4">
           <div>
-            <label className="mb-1.5 block text-sm font-medium text-foreground">
-              Card Heading
-            </label>
+            <label className="mb-1.5 block text-sm font-medium text-foreground">Card Heading</label>
             <Input
               value={contact.heading}
               onChange={(e) => updateContent("contact", { ...contact, heading: e.target.value })}

@@ -64,9 +64,7 @@ export function ItemModal({
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
                 Live Preview
               </p>
-              <div className="rounded-2xl border border-border bg-secondary/60 p-5">
-                {preview}
-              </div>
+              <div className="rounded-2xl border border-border bg-secondary/60 p-5">{preview}</div>
             </div>
           )}
         </div>

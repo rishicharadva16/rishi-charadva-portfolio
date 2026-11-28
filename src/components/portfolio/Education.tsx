@@ -15,7 +15,9 @@ const defaultSections = sectionsData as SectionsContent;
 
 export function EducationCard({ item, className }: { item: EducationItem; className?: string }) {
   return (
-    <div className={`relative rounded-2xl border border-border bg-background p-8 shadow-sm ${className ?? ""}`}>
+    <div
+      className={`relative rounded-2xl border border-border bg-background p-8 shadow-sm ${className ?? ""}`}
+    >
       <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
         <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground">
           <GraduationCap className="h-6 w-6" />

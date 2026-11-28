@@ -17,7 +17,9 @@ const defaultSections = sectionsData as SectionsContent;
 export function ExperienceCard({ item, className }: { item: ExperienceItem; className?: string }) {
   const Icon = getIcon(item.icon);
   return (
-    <div className={`rounded-2xl border border-border bg-background p-8 shadow-sm ${className ?? ""}`}>
+    <div
+      className={`rounded-2xl border border-border bg-background p-8 shadow-sm ${className ?? ""}`}
+    >
       <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
         <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-accent/10 text-accent">
           {Icon && <Icon className="h-6 w-6" />}

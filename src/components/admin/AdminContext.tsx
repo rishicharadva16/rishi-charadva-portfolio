@@ -99,23 +99,13 @@ function saveDraftToStorage(
   }
 }
 
-function describeAreaChange(
-  key: ContentKey,
-  before: unknown,
-  after: unknown,
-): string {
+function describeAreaChange(key: ContentKey, before: unknown, after: unknown): string {
   const b = before as Record<string, unknown> | undefined;
   const a = after as Record<string, unknown> | undefined;
   if (!b || !a) return "edited";
 
   const arrayField =
-    key === "skills"
-      ? "categories"
-      : key === "sections"
-        ? "order"
-        : "items" in a
-          ? "items"
-          : null;
+    key === "skills" ? "categories" : key === "sections" ? "order" : "items" in a ? "items" : null;
 
   if (arrayField && Array.isArray(b[arrayField]) && Array.isArray(a[arrayField])) {
     const bArr = b[arrayField] as Array<{ id?: string }>;
@@ -387,11 +377,7 @@ export function AdminProvider({ children }: { children: ReactNode }) {
       const currentUploads = uploadsRef.current;
       const currentDeletes = deletesRef.current;
 
-      if (
-        currentDirty.size === 0 &&
-        currentUploads.length === 0 &&
-        currentDeletes.length === 0
-      ) {
+      if (currentDirty.size === 0 && currentUploads.length === 0 && currentDeletes.length === 0) {
         toast.info("No changes to publish");
         return false;
       }

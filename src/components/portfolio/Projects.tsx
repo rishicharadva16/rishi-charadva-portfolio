@@ -15,13 +15,7 @@ import type {
 const defaultProjects = projectsData as ProjectsContent;
 const defaultSections = sectionsData as SectionsContent;
 
-export function ProjectCard({
-  project,
-  index,
-}: {
-  project: Project;
-  index?: number;
-}) {
+export function ProjectCard({ project, index }: { project: Project; index?: number }) {
   return (
     <article className="grid gap-5 lg:h-[380px] lg:grid-cols-[1.4fr_1fr] lg:items-stretch">
       {/* Uniform landscape frame keeps every project the exact same shape without cropping */}
@@ -200,10 +194,9 @@ export function Projects({
                         aria-selected={isActive}
                         aria-label={`View ${proj.name}`}
                         onClick={() => setActiveIndex(idx)}
-                        className={`h-2 rounded-full transition-all ${isActive
-                          ? "w-7 bg-accent"
-                          : "w-2 bg-border hover:bg-muted-foreground/50"
-                          }`}
+                        className={`h-2 rounded-full transition-all ${
+                          isActive ? "w-7 bg-accent" : "w-2 bg-border hover:bg-muted-foreground/50"
+                        }`}
                       />
                     );
                   })}

@@ -54,7 +54,9 @@ function ThemeEditor() {
               <input
                 type="color"
                 value={theme.primaryHex}
-                onChange={(e) => updateTheme({ ...theme, primaryHex: e.target.value.toUpperCase() })}
+                onChange={(e) =>
+                  updateTheme({ ...theme, primaryHex: e.target.value.toUpperCase() })
+                }
                 className="h-9 w-12 cursor-pointer rounded-lg border border-input bg-transparent p-1"
               />
               <Input

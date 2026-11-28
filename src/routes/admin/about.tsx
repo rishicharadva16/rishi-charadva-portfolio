@@ -105,7 +105,13 @@ function AboutEditor() {
       <section className="rounded-2xl border border-border bg-background p-6 shadow-sm">
         <div className="mb-4 flex items-center justify-between">
           <h2 className="text-lg font-semibold text-foreground">Bio Paragraphs</h2>
-          <Button type="button" variant="outline" size="sm" className="rounded-full" onClick={addParagraph}>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            className="rounded-full"
+            onClick={addParagraph}
+          >
             <Plus className="h-4 w-4" />
             Add Paragraph
           </Button>

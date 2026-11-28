@@ -4,13 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useAdmin } from "./AdminContext";
 
-export function PublishDialog({
-  open,
-  onClose,
-}: {
-  open: boolean;
-  onClose: () => void;
-}) {
+export function PublishDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const {
     getChangeSummary,
     dirty,
@@ -162,7 +156,12 @@ export function PublishDialog({
             </Button>
           ) : (
             <>
-              <Button type="button" variant="outline" className="rounded-full" onClick={handleClose}>
+              <Button
+                type="button"
+                variant="outline"
+                className="rounded-full"
+                onClick={handleClose}
+              >
                 Cancel
               </Button>
               <Button

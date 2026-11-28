@@ -85,7 +85,9 @@ function SkillsEditor() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">Skills</p>
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+            Skills
+          </p>
           <h1 className="text-3xl font-bold tracking-tight text-foreground">Skill Categories</h1>
           <p className="mt-1 text-sm text-muted-foreground">
             Drag to reorder cards, or click Edit to modify chips and icons.
