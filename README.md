@@ -37,6 +37,8 @@ Copy `.env.example` to `.env` for local development, and configure the same vari
 | `GITHUB_BRANCH` | Optional | Target branch to read and commit to (defaults to `main`). |
 | `ADMIN_PASSWORD` | Always | Password required to sign in at `/admin/login`. |
 | `SESSION_SECRET` | Always | Long random secret (64+ characters) used to sign the `HttpOnly` admin session cookie. |
+| `RESEND_API_KEY` | Optional (Contact form) | Resend API key for sending Contact form emails directly from the server (or set a Formspree URL in `/admin/contact`). |
+| `CONTACT_TO_EMAIL` | Optional | Recipient email for Contact form messages (defaults to your email in `src/content/contact.json`). |
 
 ---
 

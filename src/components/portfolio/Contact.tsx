@@ -6,6 +6,7 @@ import { toast } from "sonner";
 import { FadeIn } from "./FadeIn";
 import { SectionHeading } from "./SectionHeading";
 import { getIcon } from "@/lib/icon-registry";
+import { sendContactMessageFn } from "@/functions/contact";
 import contactData from "@/content/contact.json";
 import sectionsData from "@/content/sections.json";
 import type {
@@ -53,41 +54,42 @@ export function Contact({
     e.preventDefault();
     const form = e.currentTarget;
     const formData = new FormData(form);
+    const payload = {
+      name: String(formData.get("name") || "").trim(),
+      email: String(formData.get("email") || "").trim(),
+      subject: String(formData.get("subject") || "").trim(),
+      message: String(formData.get("message") || "").trim(),
+    };
     setSubmitting(true);
 
-    if (data.formEndpoint) {
-      try {
+    try {
+      if (data.formEndpoint) {
         const res = await fetch(data.formEndpoint, {
           method: "POST",
           headers: {
             Accept: "application/json",
             "Content-Type": "application/json",
           },
-          body: JSON.stringify({
-            name: String(formData.get("name") || ""),
-            email: String(formData.get("email") || ""),
-            subject: String(formData.get("subject") || ""),
-            message: String(formData.get("message") || ""),
-          }),
+          body: JSON.stringify(payload),
         });
         if (!res.ok) {
           throw new Error("Failed to send message");
         }
-        form.reset();
-        toast.success("Message sent — I'll get back to you soon.");
-      } catch {
-        toast.error("Could not send message right now. Please email me directly.");
-      } finally {
-        setSubmitting(false);
+      } else {
+        await sendContactMessageFn({ data: payload });
       }
-      return;
-    }
 
-    setTimeout(() => {
-      setSubmitting(false);
       form.reset();
       toast.success("Message sent — I'll get back to you soon.");
-    }, 600);
+    } catch (error) {
+      toast.error(
+        error instanceof Error
+          ? error.message
+          : "Could not send message right now. Please email me directly.",
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
