@@ -61,6 +61,28 @@
       "github": "https://github.com/rishicharadva16/HealthAI.git",
       "demo": "https://drive.google.com/file/d/1nthqgqV4HpVxy2zlRjej5yf6t7Db82jE/view?usp=drive_link",
       "visible": true
+    },
+    {
+      "id": "e988a2d5-1c76-4798-9774-8470576591b0",
+      "image": "/uploads/crackai_thumbnail.jpg",
+      "name": "CrackAI — AI Mock Interview Platform",
+      "description": "CrackAI is a full-stack AI mock interview platform that helps students and job seekers prepare through role-based mock interviews, PDF resume-driven Q&A with adaptive follow-ups, instant ATS resume scoring, and dataset-backed skill drills. Powered by a dual-AI engine (Google Gemini + Groq LLaMA 3), it also includes performance analytics, Google Drive report/study-plan exports, and a full Admin Panel.",
+      "tech": [
+        "Node.js",
+        "TypeScript",
+        "Express.js",
+        "MongoDB Atlas",
+        "Mongoose",
+        "Google Gemini API",
+        "Groq API (LLaMA 3)",
+        "HTML5",
+        "CSS3",
+        "Vanilla JS",
+        "Google Drive API"
+      ],
+      "github": "https://github.com/rishicharadva16/CrackAI.git",
+      "demo": "https://drive.google.com/file/d/1n9DQV2cxRORTNlY6uQgVS9Vup5mRosc2/view?usp=drive_link",
+      "visible": true
     }
   ]
 }
